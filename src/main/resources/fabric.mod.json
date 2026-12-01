@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hudforge",
+  "version": "${version}",
+  "name": "HudForge",
+  "description": "HUD totalmente personalizable: hotbar, inventario, barra rápida, mira y efectos. Todo movible y optimizado.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hudforge.HudForgeClient"]
+  },
+  "mixins": ["hudforge.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
